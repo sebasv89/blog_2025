@@ -1,11 +1,11 @@
-export const siteTitle = "svelez blog";
+export const siteTitle = "Anotaciones de Sebastian Vélez";
 export const siteIntro =
-  "Book Reviews & anotaciones sobre Product Development, Liderazgo, AI y psicología del comportamiento.";
+  "Anotaciones sobre AI, Product Development, Liderazgo, AI, psicología del comportamiento, book reviews, etc.";
 
 // URL del sitio para SEO/sitemaps (configurable por env en Vercel)
 export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://blog-2025.vercel.app";
+  "https://svelezblog.vercel.app";
 
 // Orden deseado para las categorías (slugs de carpeta en /content)
 export const categoryOrder: string[] = [
