@@ -1,4 +1,4 @@
-export const siteTitle = "Anotaciones de Sebastian Vélez";
+export const siteTitle = "Anotaciones de Sebastian";
 export const siteIntro =
   "Anotaciones sobre AI, Product Development, Liderazgo, AI, psicología del comportamiento, book reviews, etc.";
 
