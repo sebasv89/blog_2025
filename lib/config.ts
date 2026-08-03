@@ -18,7 +18,7 @@ export const categoryOrder: string[] = [
 
 // Mapa opcional de nombres visibles por categoría (clave = slug de carpeta)
 export const categoryNames: Record<string, string> = {
-  "articulos": "Artículos",
+  "articulos": "",
   ai: "AI",
   "sicologia-del-comportamiento": "Sicología del comportamiento",
   "reviews-de-libros": "Reviews de Libros",
