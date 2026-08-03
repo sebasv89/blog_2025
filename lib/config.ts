@@ -1,6 +1,6 @@
-export const siteTitle = "Anotaciones de Sebastian";
+export const siteTitle = "Escritos de Sebas Velez";
 export const siteIntro =
-  "Anotaciones sobre AI, Product Development, Liderazgo, AI, psicología del comportamiento, book reviews, etc.";
+  "Experimento de escritos de múltiples temas. Quizás sea un blog, pero no es seguro";
 
 // URL del sitio para SEO/sitemaps (configurable por env en Vercel)
 export const siteUrl =
@@ -18,7 +18,7 @@ export const categoryOrder: string[] = [
 
 // Mapa opcional de nombres visibles por categoría (clave = slug de carpeta)
 export const categoryNames: Record<string, string> = {
-  "liderazgo-en-tech": "Liderazgo en tech",
+  "articulos": "Artículos",
   ai: "AI",
   "sicologia-del-comportamiento": "Sicología del comportamiento",
   "reviews-de-libros": "Reviews de Libros",
