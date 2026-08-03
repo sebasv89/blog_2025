@@ -270,7 +270,10 @@ a {
 .post-content {
   display: grid;
   gap: 16px;
-  font-size: 18px;
+  font-size: 19px;
+  text-align: justify;
+  line-height: 1.8;
+  font-family: Inter, sans-serif;
 }
 .inline-code {
   background: color-mix(in oklab, var(--accent) 10%, transparent);
