@@ -5,7 +5,7 @@ export const siteIntro =
 // URL del sitio para SEO/sitemaps (configurable por env en Vercel)
 export const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://svelezblog.vercel.app";
+  "https://sebas-velez.co";
 
 // Orden deseado para las categorías (slugs de carpeta en /content)
 export const categoryOrder: string[] = [
