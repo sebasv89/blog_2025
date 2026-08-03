@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     default: "Blog",
     template: "%s",
   },
-  description: "Blog minimalista con Next.js + MDX",
+  description: "Escritos de Sebastian Velez",
 };
 
 export default function RootLayout({
