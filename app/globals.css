@@ -302,3 +302,30 @@ a {
   color: var(--accent);
   font-weight: 600;
 }
+
+
+/* Category landing pages */
+.category-header {
+  padding: 4px 0 20px;
+  border-bottom: 1px solid var(--border);
+}
+.category-kicker {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.category-header .page-title {
+  color: var(--accent);
+  font-size: 36px;
+  line-height: 1.15;
+  margin: 0 0 10px;
+}
+.category-description {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 620px;
+}
